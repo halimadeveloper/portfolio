@@ -609,6 +609,15 @@
   /* ---------- view all projects ---------- */
   .work-card.is-hidden{display:none !important;}
   .work-more{text-align:center; margin-top:40px;}
+
+  /* ---------- button colours (all sections) ---------- */
+  .h-btn.dark{background:#0b2e30; color:#fff;}
+  .h-btn.dark:hover{background:#16494c;}
+  .h-btn.teal{background:#3d9a9c; color:#fff;}
+  .h-btn.teal:hover{background:#137d80;}
+
+  /* 7 service cards: last one fills the empty space */
+  @media (min-width:561px){ .service-card:last-child{grid-column:span 2;} }
 </style>
 </head>
 <body>
@@ -701,7 +710,7 @@
           </ul>
           <div class="about-stats">
             <div class="stat"><b class="counter" data-target="150" data-suffix="+">0</b><span>Projects delivered</span></div>
-            <div class="stat"><b class="counter" data-target="8" data-suffix="">0</b><span>Services offered</span></div>
+            <div class="stat"><b class="counter" data-target="7" data-suffix="">0</b><span>Services offered</span></div>
             <div class="stat"><b class="counter" data-target="4" data-suffix="">0</b><span>Step process</span></div>
           </div>
           <div class="about-ctas">
@@ -736,36 +745,31 @@
         </div>
         <div class="service-card">
           <span class="sheet">A-02</span>
-          <h3>Shopify store development</h3>
-          <p>Stores that are easy to manage and ready to sell.</p>
-        </div>
-        <div class="service-card">
-          <span class="sheet">A-03</span>
           <h3>WooCommerce development</h3>
           <p>Online shops on WordPress with smooth checkout.</p>
         </div>
         <div class="service-card">
-          <span class="sheet">A-04</span>
+          <span class="sheet">A-03</span>
           <h3>Elementor Pro development</h3>
           <p>Flexible pages you can edit without code.</p>
         </div>
         <div class="service-card">
-          <span class="sheet">A-05</span>
+          <span class="sheet">A-04</span>
           <h3>Website redesign</h3>
           <p>Modernize an old site to look and perform better.</p>
         </div>
         <div class="service-card">
-          <span class="sheet">A-06</span>
+          <span class="sheet">A-05</span>
           <h3>Landing pages</h3>
           <p>High-converting pages for campaigns and offers.</p>
         </div>
         <div class="service-card">
-          <span class="sheet">A-07</span>
+          <span class="sheet">A-06</span>
           <h3>Speed optimization</h3>
           <p>Faster loading for better rankings and sales.</p>
         </div>
         <div class="service-card">
-          <span class="sheet">A-08</span>
+          <span class="sheet">A-07</span>
           <h3>Maintenance and support</h3>
           <p>Updates, fixes and technical help after launch.</p>
         </div>
@@ -1046,7 +1050,6 @@
           <h4>CMS &amp; Page Builders</h4>
           <ul class="spec-list">
             <li>WordPress <div class="skill-bar-wrap"><div class="skill-bar" data-level="95"></div></div></li>
-            <li>Shopify <div class="skill-bar-wrap"><div class="skill-bar" data-level="90"></div></div></li>
             <li>WooCommerce <div class="skill-bar-wrap"><div class="skill-bar" data-level="90"></div></div></li>
             <li>Elementor Pro <div class="skill-bar-wrap"><div class="skill-bar" data-level="92"></div></div></li>
           </ul>
@@ -1154,7 +1157,6 @@
                   <label for="fservice">Service</label>
                   <select id="fservice" name="service">
                     <option>WordPress website</option>
-                    <option>Shopify store</option>
                     <option>WooCommerce store</option>
                     <option>Website redesign</option>
                     <option>Landing page</option>
